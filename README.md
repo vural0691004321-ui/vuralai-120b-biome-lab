@@ -65,7 +65,12 @@ python biome_hibernate.py `
   --keep-experts 48
 ```
 
-### 2. En Verimli Çalıştırma Komutu (12 GB VRAM + 32 GB RAM)
+### 2. Tek Tıkla Çalıştır (Windows `.bat`)
+Çift tıklayarak `llama-server` ve tarayıcı Web UI'ı (`http://127.0.0.1:8090`) tek seferde açabilirsiniz:
+- **[run_120b_biome48.bat](run_120b_biome48.bat)** — Ultra hızlı (`23.45 GB`, `22–25.5 t/s`, sıfır disk taşması)
+- **[run_120b_biome80.bat](run_120b_biome80.bat)** — Yüksek muhakeme & kodlama (`37.69 GB`)
+
+### 3. Manuel Çalıştırma Komutu (12 GB VRAM + 32 GB RAM)
 ```powershell
 llama-server.exe `
   -m gpt-oss-120b-biome48-MXFP4.gguf `
