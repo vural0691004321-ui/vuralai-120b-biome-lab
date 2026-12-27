@@ -1,0 +1,21 @@
+# Large model weights & binary data
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+imatrix.dat
+
+# Directories with large binaries or downloaded models
+gpt-oss-120b/
+llama_cpp/
+Qwen3.6-35B-Coding-VuralAI-Mod/
+
+# Python / OS / Temp
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
