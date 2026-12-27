@@ -35,30 +35,40 @@ Bu çalışma, **120B parametreli MoE (`gpt-oss-120b-MXFP4`, 59.03 GB)** modelin
 
 ## Ölçülen Benchmark Sonuçları (RTX 3060 12 GB + 32 GB RAM)
 
-| Faz / Model | Boyut | Yükleme | FastAPI (t/s) | PostgreSQL (t/s) | Bug Fix (t/s) | Ortalama | Not |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| **Faz 0: Original MXFP4** | `59.03 GB` | `14.78 s` | `1.49` | `2.53` | `2.89` | `2.45 t/s` | Disk/pagefile taşması |
-| **Faz 1: Biome-64** | `30.57 GB` | `11.65 s` | `5.43` | `5.93` | `6.42` | `5.76 t/s` | Kanal sızıntısı & mantık kaybı |
-| **Faz 1.5: Biome-80** | `37.69 GB` | `13.95 s` | `3.77` | `4.68` | `4.76` | **`4.59 t/s`** | Temiz format, kod & Türkçe tam kalite |
-| **Faz 2: Biome-80 + 7.5G Cache** | `37.69 GB` | **`7.65 s`** | **`4.16`** | **`4.90`** | **`4.85`** | `4.22 t/s` | Kodlama görevlerinde **1.68x–2.79x** hızlanma |
+### 20 Görevlik Gerçek Kıyaslama (Ortalama)
+| Faz / Model | Boyut | Yükleme | Prompt (t/s) | Üretim (t/s) | Hızlanma | Not |
+| :--- | :---: | :---: | :---: | :---: | :---: | :--- |
+| **Faz 0: Original MXFP4** | `59.03 GB` | `15.16 s` | `4.02` | `2.51` | `1.00x` | Disk/pagefile taşması |
+| **Faz 1.5 + 2: Biome-80 + 7.5G Cache** | `37.69 GB` | `12.18 s` | **`6.91`** | **`4.30`** | **`1.71x`** | 18/20 tam kalite; reasoning açıkken mantık hatası sıfırlandı |
+
+### Bukalemun (`Biome-48`) & Arı Kovanı (`Top-3`) Atılımı
+`23.45 GB` boyutundaki **`Biome-48`** modeli **12 GB VRAM + 32 GB RAM içine sıfır disk taşmasıyla** tamamen sığdığı için hız duvarını kırdı:
+
+| Model / Yöntem | Boyut | FastAPI (t/s) | PostgreSQL (t/s) | Bug Fix (t/s) | Turkish Summary (t/s) |
+| :--- | :---: | ---: | ---: | ---: | ---: |
+| **Original MXFP4** | `59.03 GB` | `2.02` | `2.91` | `2.82` | `1.55` |
+| **Biome-80 + Top-3 (Arı Kovanı)** | `37.69 GB` | `4.10` | `6.61` | - | - |
+| **Bukalemun Biome-48 (Sıfır Disk Taşması)** | **`23.45 GB`** | **`11.61`** (`5.75x`) | **`22.39`** (`7.69x`) | **`22.59`** (`8.01x`) | **`25.51`** (**`16.46x`**) |
+
+> **Kalite Çözümü Notu:** 20 görevlik testte `15. Logic Puzzle` sorusunda görülen hata (`10 tavuk, 4 inek`), `--reasoning-budget 0` bayrağının düşünme kanalını kapatmasından kaynaklanıyordu. Reasoning açıkken `Biome-80` denklemi (`2(14 - i) + 4i = 40`) kusursuz çözdü.
 
 ---
 
 ## Yeniden Üretim ve Çalıştırma
 
-### 1. Biome-80 Modelini Üretme
+### 1. Biome Modelini Üretme (`80` Genel / `48` Ultra-Hızlı Bukalemun)
 ```powershell
 python biome_hibernate.py `
   --src C:\model_lab\gpt-oss-120b\gpt-oss-120b-MXFP4.gguf `
   --imatrix C:\model_lab\imatrix_120b_rich.gguf `
-  --dst C:\model_lab\gpt-oss-120b\gpt-oss-120b-biome80-MXFP4.gguf `
-  --keep-experts 80
+  --dst C:\model_lab\gpt-oss-120b\gpt-oss-120b-biome48-MXFP4.gguf `
+  --keep-experts 48
 ```
 
 ### 2. En Verimli Çalıştırma Komutu (12 GB VRAM + 32 GB RAM)
 ```powershell
 llama-server.exe `
-  -m gpt-oss-120b-biome80-MXFP4.gguf `
+  -m gpt-oss-120b-biome48-MXFP4.gguf `
   -ngl 37 -cmoe --moe-cache-fit `
   -b 1024 -ub 1024 -ctk q8_0 -ctv q8_0 `
   -fa on -c 4096 -t 8
