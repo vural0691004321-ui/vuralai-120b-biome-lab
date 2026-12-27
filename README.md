@@ -73,3 +73,12 @@ llama-server.exe `
   -b 1024 -ub 1024 -ctk q8_0 -ctv q8_0 `
   -fa on -c 4096 -t 8
 ```
+
+---
+
+## Lisans (Kişisel Kullanıma Açık, Ticariye Kapalı)
+
+Bu proje, tüm kodlar, benchmark raporları ve türetilen model ağırlıkları **[PolyForm Noncommercial License 1.0.0](LICENSE)** kapsamında lisanslanmıştır:
+- **İzin Verilen:** Kişisel kullanım, akademik araştırma, eğitim ve ticari olmayan açık paylaşım.
+- **Yasaklanan:** Yazarın yazılı izni olmadan ticari kullanım, ücretli ürün/hizmete entegrasyon veya ticari barındırma.
+
