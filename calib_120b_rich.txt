@@ -1,0 +1,131 @@
+Artificial intelligence models with hundreds of billions of parameters rely on sparse Mixture-of-Experts routing, quantization, and low-rank matrix factorization to fit within consumer hardware limits such as 12 GB VRAM.
+def fibonacci(n: int) -> list[int]:
+    if n <= 0:
+        return []
+    seq = [0, 1]
+    while len(seq) < n:
+        seq.append(seq[-1] + seq[-2])
+    return seq[:n]
+
+Yapay zeka ağırlık matrisleri yüksek boyutlu uzaylarda yoğun dağılım gösterir. Shannon entropi sınırları kayıpsız sıkıştırmayı kısıtlasa da, kayıplı nicemleme (quantization) ve uzman katman paylaşımı ile büyük dil modelleri yerel donanımda çalıştırılabilir.
+SELECT u.id, u.name, COUNT(o.id) AS total_orders FROM users u LEFT JOIN orders o ON o.user_id = u.id GROUP BY u.id, u.name HAVING COUNT(o.id) > 5 ORDER BY total_orders DESC;
+In linear algebra, Singular Value Decomposition factors a matrix M into U * Sigma * V^T, capturing the most significant singular values while discarding low-energy noise components.
+Holographic and orthogonal transforms such as the Walsh-Hadamard transform redistribute outlier magnitudes evenly across weight blocks, enabling stable 2-bit quantization without catastrophic accuracy loss.
+class HybridCache:
+    def __init__(self, max_vram_mb: int = 10240):
+        self.max_vram_mb = max_vram_mb
+        self.active_layers = {}
+    def load_expert(self, layer_id: int, expert_id: int):
+        key = (layer_id, expert_id)
+        self.active_layers[key] = True
+        return key
+Bir insan hücresindeki DNA, histon proteinleri etrafına sarılarak kromatin yapısını oluşturur ve yalnızca ihtiyaç duyulan gen bölgesi açılarak okunur.
+async function fetchWithRetry(url: string, retries = 3): Promise<Response> {
+  for (let i = 0; i < retries; i++) {
+    try {
+      const res = await fetch(url);
+      if (res.ok) return res;
+    } catch (err) {
+      if (i === retries - 1) throw err;
+    }
+  }
+  throw new Error("Request failed");
+}
+
+
+<|start|>user<|message|>Python FastAPI ile /health ve /users/{id} GET endpointi yaz, kisa tut.<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>PostgreSQL icin her musterinin son 3 siparisini ROW_NUMBER() ile getiren kisa SQL yaz.<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>TypeScript ile generic bir debounce(fn, delayMs) fonksiyonu yaz.<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>Rust ile bir dosyayi okuyup satir sayisini Result<usize, std::io::Error> donduren kisa fonksiyon yaz.<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>C++17 ile std::vector kullanarak iki sirali diziyi kopyalamadan birlestiren kisa bir fonksiyon yaz.<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>PowerShell ile bir log dosyasinda 'ERROR' gecen son 10 satiri filtreleyen tek satirlik komut yaz.<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>Su Python kodundaki iki hatayi bul ve duzelt: def add_item(x, lst=[]): lst.append(x); return lst<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>Ic ice 3 if blogu iceren bir kullanici dogrulama fonksiyonunu early-return ile temiz Python koduna cevir.<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>Python ile tekrar eden elemanli sirali dizide hedefin ilk indeksini bulan O(log n) binary search yaz.<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>Turkiye cep telefonu numaralarini (+90 5xx xxx xx xx veya 05xx) eslestiren kisa bir regex yaz ve acikla.<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>Python'da divide(a, b) fonksiyonu icin normal ve ZeroDivisionError durumlarini test eden pytest kodu yaz.<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>Su metinden ad, sehir ve yasi sadece gecerli JSON olarak cikar: 'Ahmet Yilmaz, 34 yasinda, Ankara ikametli.'<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>Yuksek trafikli bir API icin Redis tabanli Token Bucket rate limiter mimarisini 4 kisa maddede acikla.<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>Su SQL sorgusundaki guvenlik acigini acikla ve Python psycopg2 ile guvenli halini yaz: f'SELECT * FROM users WHERE name={u}'<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>Bir ciftlikte tavuklar ve inekler var. Toplam 14 bas ve 40 ayak olduguna gore kac tavuk ve kac inek vardir?<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>Hilesiz iki zar atildiginda toplamlarinin 9 gelme olasiligi nedir? Kisa adimlarla hesapla.<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>Asagidaki metni 3 kisa maddede ozetle: MoE modelleri her token icin yalnizca birkaç uzmani aktif ederek 35B parametreyi ~3B aktif hesaplamayla calistirir. Imatrix destekli 3-bit nicemleme ve hibrit VRAM+RAM paylasimi sayesinde 12 GB GPU'larda yuksek hiz ve dogruluk elde edilir.<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>Translate to clear Turkish: 'Quantization reduces memory bandwidth pressure by representing weights in lower bit-widths while preserving critical attention heads.'<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>Bir e-ticaret sepet toplamini hesaplayan fonksiyon icin dikkat edilmesi gereken 5 kritik edge-case yaz.<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+<|start|>user<|message|>Python FastAPI uygulamasi icin kucuk boyutlu bir multi-stage Dockerfile ornegi yaz.<|end|>
+<|start|>assistant<|channel|>analysis<|message|>Soruyu analiz edelim.<|end|>
+<|start|>assistant<|channel|>final<|message|>Cozum hazir.<|end|>
+
+2x + 4y = 40, x + y = 14 => x = 8, y = 6. Olasilik: 4/36 = 1/9. SELECT ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY order_date DESC).
+
+Artificial intelligence models with hundreds of billions of parameters rely on sparse Mixture-of-Experts routing, quantization, and low-rank matrix factorization to fit within consumer hardware limits such as 12 GB VRAM.
+def fibonacci(n: int) -> list[int]:
+    if n <= 0:
+        return []
+    seq = [0, 1]
+    while len(seq) < n:
+        seq.append(seq[-1] + seq[-2])
+    return seq[:n]
+
+Yapay zeka ağırlık matrisleri yüksek boyutlu uzaylarda yoğun dağılım gösterir. Shannon entropi sınırları kayıpsız sıkıştırmayı kısıtlasa da, kayıplı nicemleme (quantization) ve uzman katman paylaşımı ile büyük dil modelleri yerel donanımda çalıştırılabilir.
+SELECT u.id, u.name, COUNT(o.id) AS total_orders FROM users u LEFT JOIN orders o ON o.user_id = u.id GROUP BY u.id, u.name HAVING COUNT(o.id) > 5 ORDER BY total_orders DESC;
+In linear algebra, Singular Value Decomposition factors a matrix M into U * Sigma * V^T, capturing the most significant singular values while discarding low-energy noise components.
+Holographic and orthogonal transforms such as the Walsh-Hadamard transform redistribute outlier magnitudes evenly across weight blocks, enabling stable 2-bit quantization without catastrophic accuracy loss.
+class HybridCache:
+    def __init__(self, max_vram_mb: int = 10240):
+        self.max_vram_mb = max_vram_mb
+        self.active_layers = {}
+    def load_expert(self, layer_id: int, expert_id: int):
+        key = (layer_id, expert_id)
+        self.active_layers[key] = True
+        return key
+Bir insan hücresindeki DNA, histon proteinleri etrafına sarılarak kromatin yapısını oluşturur ve yalnızca ihtiyaç duyulan gen bölgesi açılarak okunur.
+async function fetchWithRetry(url: string, retries = 3): Promise<Response> {
+  for (let i = 0; i < retries; i++) {
+    try {
+      const res = await fetch(url);
+      if (res.ok) return res;
+    } catch (err) {
+      if (i === retries - 1) throw err;
+    }
+  }
+  throw new Error("Request failed");
+}
