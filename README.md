@@ -125,4 +125,4 @@ Bu proje, tüm kodlar, benchmark raporları ve türetilen model ağırlıkları 
 - **İzin Verilen:** Kişisel kullanım, akademik araştırma, eğitim ve ticari olmayan açık paylaşım.
 - **Yasaklanan:** Yazarın yazılı izni olmadan ticari kullanım, ücretli ürün/hizmete entegrasyon veya ticari barındırma.
 
-The base model gpt-oss-120b stays under Apache 2.0: [NOTICE](NOTICE), [LICENSE-APACHE-2.0](LICENSE-APACHE-2.0). / Ana model gpt-oss-120b Apache 2.0 lisansında kalır.
+The base model gpt-oss-120b stays under Apache 2.0: [NOTICE](NOTICE), [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). / Ana model gpt-oss-120b Apache 2.0 lisansında kalır.
