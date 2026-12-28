@@ -20,6 +20,10 @@ tags:
 
 # VuralAI — 120B (`gpt-oss-120b`) Düşük Donanım Optimizasyon Laboratuvarı
 
+> **Hazır Model İndirme (Hugging Face):** [vural6634/gpt-oss-120b-biome-hibernation](https://huggingface.co/vural6634/gpt-oss-120b-biome-hibernation) (`gpt-oss-120b-biome48-MXFP4.gguf` `23.45 GB` & `gpt-oss-120b-biome80-MXFP4.gguf` `37.69 GB`)
+>
+> **⚡ Tek Tıkla Otomatik Kurulum (Ollama Gerektirmez):** `start_120b.bat` dosyasına çift tıklayın (veya `python setup_and_run_120b.py` çalıştırın). CUDA `llama-server` motorunu ve `Biome-48` modelini Hugging Face'ten otomatik indirip `http://127.0.0.1:8090` üzerinde başlatır.
+
 Bu çalışma, **120B parametreli MoE (`gpt-oss-120b-MXFP4`, 59.03 GB)** modelini **RTX 3060 (12 GB VRAM) + 32 GB RAM + Ryzen 7 5700X** gibi mütevazı bir tüketici donanımında çalıştırmak için **doğadan, hayvanlar aleminden ve kuantum mekaniğinden** ilham alan özgün tekniklerin araştırma, deney ve benchmark kayıtlarını içerir.
 
 > **GitHub & Hugging Face Kullanımı:**
