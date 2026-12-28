@@ -1,3 +1,23 @@
+---
+language:
+- tr
+- en
+license: other
+license_name: polyform-noncommercial-1.0.0
+license_link: LICENSE
+library_name: gguf
+pipeline_tag: text-generation
+tags:
+- gguf
+- moe
+- gpt-oss-120b
+- mxfp4
+- biome-hibernation
+- low-vram
+- llama.cpp
+- vuralai
+---
+
 # VuralAI — 120B (`gpt-oss-120b`) Düşük Donanım Optimizasyon Laboratuvarı
 
 Bu çalışma, **120B parametreli MoE (`gpt-oss-120b-MXFP4`, 59.03 GB)** modelini **RTX 3060 (12 GB VRAM) + 32 GB RAM + Ryzen 7 5700X** gibi mütevazı bir tüketici donanımında çalıştırmak için **doğadan, hayvanlar aleminden ve kuantum mekaniğinden** ilham alan özgün tekniklerin araştırma, deney ve benchmark kayıtlarını içerir.
