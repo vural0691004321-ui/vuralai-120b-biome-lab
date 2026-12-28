@@ -7,18 +7,32 @@ license_name: polyform-noncommercial-1.0.0
 license_link: LICENSE
 library_name: gguf
 pipeline_tag: text-generation
+base_model: openai/gpt-oss-120b
+base_model_relation: quantized
 tags:
 - gguf
-- moe
-- gpt-oss-120b
-- mxfp4
-- biome-hibernation
-- low-vram
 - llama.cpp
+- moe
+- gpt-oss
+- gpt-oss-120b
+- openai
+- mxfp4
+- pruned
+- expert-pruning
+- experimental
+- 12gb-vram
+- low-vram
+- rtx3060
+- local-llm
+- biome-hibernation
 - vuralai
 ---
 
-# VuralAI — 120B (`gpt-oss-120b`) Düşük Donanım Optimizasyon Laboratuvarı
+# gpt-oss-120b on 12 GB VRAM: experimental expert-pruned GGUF for llama.cpp | VuralAI
+
+**English:** Experimental expert-pruned versions of gpt-oss-120b (Biome-48 and Biome-80, MXFP4 GGUF) that run on a 12 GB GPU with 32 GB RAM through llama.cpp. Free for noncommercial use only.
+
+**Türkçe:** gpt-oss-120b'nin uzman sayısı azaltılmış, 12 GB VRAM ve 32 GB RAM ile çalışan deneysel sürümleri.
 
 > **Hazır Model İndirme (Hugging Face):** [vural6634/gpt-oss-120b-biome-hibernation](https://huggingface.co/vural6634/gpt-oss-120b-biome-hibernation) (`gpt-oss-120b-biome48-MXFP4.gguf` `23.45 GB` & `gpt-oss-120b-biome80-MXFP4.gguf` `37.69 GB`)
 >
@@ -111,3 +125,4 @@ Bu proje, tüm kodlar, benchmark raporları ve türetilen model ağırlıkları 
 - **İzin Verilen:** Kişisel kullanım, akademik araştırma, eğitim ve ticari olmayan açık paylaşım.
 - **Yasaklanan:** Yazarın yazılı izni olmadan ticari kullanım, ücretli ürün/hizmete entegrasyon veya ticari barındırma.
 
+The base model gpt-oss-120b stays under Apache 2.0: [NOTICE](NOTICE), [LICENSE-APACHE-2.0](LICENSE-APACHE-2.0). / Ana model gpt-oss-120b Apache 2.0 lisansında kalır.

@@ -1,0 +1,11 @@
+VuralAI
+Copyright 2026 VuralAI (https://www.vuralai.com)
+
+The model files are modified versions of gpt-oss-120b (OpenAI), https://huggingface.co/openai/gpt-oss-120b.
+The original model is licensed under the Apache License, Version 2.0 (see LICENSE-APACHE-2.0).
+Changes made by VuralAI: some experts removed: Biome-48 keeps 48 and Biome-80 keeps 80 of 128 per layer.
+
+VuralAI's own code, documentation and changes are licensed under the
+PolyForm Noncommercial License 1.0.0 (see LICENSE). Commercial use is not permitted
+without a separate license from VuralAI. The rights that the Apache License grants
+for the original model are not restricted.
